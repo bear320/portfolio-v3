@@ -44,15 +44,6 @@ export const DATA = {
     "Docker",
     "Figma",
   ],
-  navbar: [
-    // { href: "/", icon: Icons.home, label: "Home" },
-    // { href: "/blog", icon: Icons.blog, label: "Blog" },
-    {
-      href: "https://drive.google.com/file/d/1rlC4dUzS7jXXA0C0Ll0ZLtPQPUNzb5dN/view?usp=drive_link",
-      icon: Icons.resume,
-      label: "履歷",
-    },
-  ],
   contact: {
     email: "aaabear320@gmail.com",
     tel: "+123456789",
