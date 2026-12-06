@@ -89,9 +89,9 @@ export const DATA = {
       title: "前端工程師 Frontend Developer (Vue.js)",
       logoUrl: "/autoaiot.svg",
       start: "Apr 2023",
-      end: "Now",
+      end: "Oct 2025",
       description:
-        "運用技能：JavaScript、TypeScript、Vue3、Nuxt3、React、Tailwind CSS、Sass。<br/>工作內容：前端頁面搭建、既有網站維護、串接 API、程式碼重構、後台與操作系統開發、互動遊戲開發、技術文件撰寫、前端技術研究、SEO 設置。<br/>參與專案：台灣戲曲中心（觀眾服務網、洗手間看板系統）、技職大玩JOB（官網維護、後台系統開發、互動遊戲開發與重構）、可口可樂互動專案（闖關與抽獎系統開發）、三軍總醫院運動醫學中心（智慧戰情室分析系統開發）、台灣國際人工智慧暨物聯網展（互動遊戲開發）、公司內部專案（官網重構與 SEO 設置、場域監控系統開發）。",
+        "運用技能：JavaScript、TypeScript、Vue3、Nuxt3、React、Tailwind CSS、Sass。<br/>工作內容：前端頁面搭建、既有網站維護、串接 API、程式碼重構、後台與操作系統開發、互動遊戲開發、技術文件撰寫、前端技術研究、SEO 設置。<br/>參與專案：這嘉最好玩（嘉義商圈旅遊網站）、台灣戲曲中心（觀眾服務網、洗手間看板系統）、技職大玩JOB（官網維護、後台系統開發、互動遊戲開發與重構）、可口可樂互動專案（闖關與抽獎系統開發）、三軍總醫院運動醫學中心（智慧戰情室分析系統開發）、台灣國際人工智慧暨物聯網展（互動遊戲開發）、公司內部專案（官網重構與 SEO 設置、場域監控系統開發）。",
     },
     {
       company: "ProLINK International Translation Service Limited",
@@ -134,11 +134,45 @@ export const DATA = {
   ],
   projects: [
     {
+      title: "這嘉最好玩 - 嘉義商圈旅遊網站",
+      href: "https://explorechiayi.com/",
+      dates: "Aug 2025 - Oct 2025",
+      description:
+        "為方便不同語言的旅客規劃嘉義行程，網站以中、英、日、韓四種語言介紹森林鐵道與茶文化兩條主題路線，讓旅客在同一處查詢沿途店家與優惠、報名活動。",
+      technologies: ["TypeScript", "Vue 3", "Vite", "Vue Router", "Tailwind CSS", "TanStack Query", "Axios", "VeeValidate", "GSAP"],
+      links: [
+        {
+          type: "網站連結",
+          href: "https://explorechiayi.com/",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/explorechiayi.jpg",
+      video: "",
+    },
+    {
+      title: "兆達精密有限公司 - 官方網站",
+      href: "https://www.jawdar.com.tw/about/",
+      dates: "Aug 2025 - Sep 2025",
+      description:
+        "國內外客戶在詢價前需要確認零件是否符合用途，兆達精密的中英文官網依類別與用途整理零件和型錄，讓客戶找到所需產品後，加入清單並一次送出詢價需求。",
+      technologies: ["Astro", "React", "TypeScript", "Tailwind CSS", "Nanostores", "Embla Carousel", "Astro SEO"],
+      links: [
+        {
+          type: "網站連結",
+          href: "https://www.jawdar.com.tw/about/",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/jawdar-about-nav.jpg",
+      video: "",
+    },
+    {
       title: "臺灣戲曲中心 - 觀眾服務網",
       href: "https://audienceservice.ncfta.gov.tw/",
       dates: "Oct 2024 - May 2025",
       description:
-        "本專案為臺灣戲曲中心打造的觀眾服務網，透過整合式網頁系統，提供場館導引、空氣品質監測、緊急事件指引、服務資訊、問卷回饋與洗手間使用狀況等功能，協助現場觀眾即時掌握所需資訊。系統支援雙語介面、主題切換與字級調整，並搭配視覺化圖表與互動式操作介面，強化使用者體驗與資訊可及性。其中洗手間使用狀況與人流資訊結合 IoT 感測設備，並透過 Socket.IO 實現即時資料更新與畫面同步，提供即時性與準確度兼具的互動服務，整體系統兼具實用性、易用性與現場應用彈性。",
+        "為方便觀眾在場館內查詢資訊，服務網整合場館位置、服務資訊與洗手間使用狀況，並支援雙語瀏覽與文字大小調整，讓觀眾用手機就能掌握排隊情形。",
       technologies: [
         "Typescript",
         "Vite",
@@ -158,6 +192,11 @@ export const DATA = {
           href: "https://audienceservice.ncfta.gov.tw/",
           icon: <Icons.globe className="size-3" />,
         },
+        {
+          type: "專案說明",
+          href: "https://auto-aiot.com/cases/posts/theatre-center-1",
+          icon: <Icons.document className="size-3" />,
+        },
       ],
       image: "",
       video: "/audience-service.mp4",
@@ -167,7 +206,7 @@ export const DATA = {
       href: "",
       dates: "Oct 2024 - May 2025",
       description:
-        "本專案為臺灣戲曲中心建置的即時廁所看板系統，整合 IoT 硬體設備，提供場館內各樓層洗手間與無障礙設施的使用狀態與人流資訊。使用者可透過安裝於現場的顯示螢幕，即時掌握當前廁所的排隊情況與設備使用狀況。前端介面以 Vue 開發，顯示內容包含場館名稱、天氣、目前時間、廁所位置地圖與設備狀態，並透過色彩標示提升視覺辨識效率。前端實作負責接收後端透過 Socket.IO 傳輸的即時資料，並建置狀態監聽與畫面自動更新機制，確保資訊呈現即時、穩定且直觀，強化整體使用體驗與現場導引效率。",
+        "觀眾在尋找洗手間時，也需要知道是否要排隊或有無障礙設施可用，場館看板因此將各樓層的位置、即時排隊情形與設施使用狀況集中呈現，方便觀眾選擇。",
       technologies: [
         "Typescript",
         "Vite",
@@ -183,8 +222,8 @@ export const DATA = {
       ],
       links: [
         {
-          type: "系統文件",
-          href: "https://gamma.app/docs/-q7z5fcrn8z3ghuu",
+          type: "專案說明",
+          href: "https://auto-aiot.com/cases/posts/theatre-center-2",
           icon: <Icons.document className="size-3" />,
         },
       ],
@@ -196,7 +235,7 @@ export const DATA = {
       href: "https://destiny-decoded.netlify.app/",
       dates: "Oct 2024",
       description:
-        "本專案為彰化縣打石巷形象商圈活動所設計的互動式算命小遊戲，結合塔羅牌元素與網頁技術，使用者可透過網站即時查詢當日運勢。本專案為自學 React 後的首個實作作品，開發時採用 TypeScript 以提升程式碼可讀性與可維護性，並運用 Tailwind CSS 加速 UI 開發流程。整體開發週期約為一週，完成具備簡易互動體驗與主題風格一致的前端應用。",
+        "為讓彰化打石巷商圈活動提供線上互動體驗，專案開發了塔羅主題網頁遊戲，開發時間約一週，參加者可透過遊戲查看當日運勢。",
       technologies: [
         "Typescript",
         "Vite",
@@ -224,7 +263,7 @@ export const DATA = {
       href: "",
       dates: "Apr 2024 - Oct 2024",
       description:
-        "本系統為三軍總醫院運動醫學中心量身開發，主要功能為即時整合與呈現現場硬體設備資訊。透過 WebSocket 技術，即時接收並更新儀表板上的場域地圖資訊，包括患者位置、生理數據、設備使用狀況與當日報到情形等。系統前端以 Axios 串接 API，提供醫療人員快速檢視患者醫療紀錄的介面，並與多項硬體設備進行深度整合，支援遠端操作控制、即時復健影像查看與影像投放至指定螢幕等功能。",
+        "為方便醫療人員掌握復健現場狀況，系統將病患報到、復健狀況與設備使用情形整合到同一畫面，讓醫療人員集中查看資訊、遠端操作設備，並將即時復健影像投放至指定螢幕。",
       technologies: [
         "Typescript",
         "Vite",
@@ -238,8 +277,8 @@ export const DATA = {
       ],
       links: [
         {
-          type: "系統文件",
-          href: "https://gamma.app/docs/-c1s8mlc992ts08r",
+          type: "專案說明",
+          href: "https://auto-aiot.com/cases/posts/tsgh-1",
           icon: <Icons.document className="size-3" />,
         },
         {
@@ -256,7 +295,7 @@ export const DATA = {
       href: "https://auto-aiot.com/",
       dates: "Jan 2024 - Feb 2024",
       description:
-        "本專案為期兩個月，目標為建置公司官方網站，選用當時新推出的 Nuxt 3 作為主要開發框架，以提升網站的 SEO 表現。考量專案未搭配後端服務，採用 Nuxt Content 作為靜態內容管理工具，並針對 Markdown 文件進行樣式自訂與開發專屬元件，以實現高度客製化的文章展示。網站樣式使用 Sass 撰寫，搭配 RWD 響應式設計以支援多裝置瀏覽，並整合 AOS 實現視覺動態效果。SEO 部分涵蓋標題、關鍵字、描述與社群分享圖等設定，並透過 Nuxt SEO 套件強化搜尋引擎優化，最終完成一個兼具效能與視覺品質的官方網站。",
+        "為讓有合作需求的客戶了解奧圖數位的開發服務，專案建置了支援手機與電腦瀏覽的官網，集中呈現展覽互動裝置、場館觀眾服務系統等服務與實際案例。",
       technologies: [
         "Typescript",
         "Vue",
@@ -288,7 +327,7 @@ export const DATA = {
       href: "https://www.mindnodeair.com/",
       dates: "Oct 2023 - Dec 2023",
       description:
-        "因應公司舊版官網設計風格過時且內容長期未更新，啟動新版官方網站的重新設計與開發。考量當時對 Nuxt 框架尚不熟悉，專案採用 Vite Plugin SSR 實現伺服器端渲染，以提升網站效能與載入速度，並結合 Ranking 工具進行 SEO 優化與持續改善。開發過程中運用了 VueUse 以提升開發效率，並整合 Vue 3 Carousel 與 Particles 分別實現圖片輪播與背景動畫效果，強化網站的視覺吸引力與互動體驗。",
+        "為讓活動主辦方了解展覽可採用的設備與服務，專案改版脈動心聯官網，重新整理數位展覽規劃與設備租賃等資訊，方便訪客查閱電視牆、數位看板和集中管理播放內容的方式。",
       technologies: [
         "Typescript",
         "Vite",
@@ -313,7 +352,7 @@ export const DATA = {
       href: "https://www.twmakers.com.tw/web/game/game_mex.jsp#gameInId",
       dates: "2023 - 2024",
       description:
-        "接手本專案時，系統存在大量技術債，元件間高度耦合，任何變動皆可能影響整體運作，導致維護成本高於重構成本。為改善此狀況，與設計團隊密切合作，進行為期約四至五個月的完整介面與功能重構，全面優化使用者體驗與程式結構，提升系統的穩定性與可維護性。重構期間同步擴充多項功能，包括新增多種職業類型、圖鑑功能與公告模組，並增加可飼養獅子的選項，強化遊戲的深度與玩家的操作彈性。截至目前，該遊戲已累積 2,423 位玩家參與，並持續穩定成長中。",
+        "梅克獅以養成獅子、換裝與任務引導玩家認識不同職業，改版延續這個玩法，更新介面並新增職業、獅子角色與圖鑑；遊戲曾累計 2,423 位玩家參與。",
       technologies: [
         "Typescript",
         "Vite",
@@ -330,6 +369,11 @@ export const DATA = {
           href: "https://www.twmakers.com.tw/web/game/game_mex.jsp#gameInId",
           icon: <Icons.globe className="size-3" />,
         },
+        {
+          type: "專案說明",
+          href: "https://auto-aiot.com/cases/posts/twmakers",
+          icon: <Icons.document className="size-3" />,
+        },
       ],
       image: "",
       video: "/maker-lion.mp4",
@@ -339,7 +383,7 @@ export const DATA = {
       href: "https://www.twmakers.com.tw/web/game/game.jsp#gameId",
       dates: "2023 - 2024",
       description:
-        "在參與該專案的兩年間，負責開發共六款互動遊戲，分別為「經營大亨」、「魔法寶石大冒險」、「快門冒險」、「夢畫奇緣」、「菜鳥出任務」與「自給自足大冒險」，內容涵蓋益智、闖關、經營等多種類型。初期以 Vue 進行開發，後期導入 React 框架，並成功應用於後續遊戲製作中，提升前端開發效率與維護性。六款遊戲上線後累積總遊玩次數超過 9,500 次，提升了用戶互動率與專案整體成效。",
+        "為讓玩家透過互動體驗不同的職業主題，專案推出六款涵蓋益智、闖關與經營的遊戲，上線後合計遊玩超過 9,500 次。",
       technologies: [
         "Typescript",
         "Vite",
@@ -391,7 +435,7 @@ export const DATA = {
       href: "",
       dates: "2023 - 2024",
       description:
-        "本專案為一套後台系統，提供網站前台內容管理與數據分析功能。主要功能包含：技職大玩 JOB 網站流量數據分析、Google Analytics 數據視覺化展示、電子報及寄送群組管理（含 CRUD 操作）、梅克獅公告與背景管理（含 CRUD 操作）、以及帳號管理等。系統使用 ECharts 實作資料視覺化，並透過 Quill 富文本編輯器進行電子報與公告內容的編輯與管理。",
+        "網站管理人員需要追蹤流量、編輯電子報與維護遊戲內容，後台將這些工作集中到同一套系統，讓管理人員能在查看流量圖表的同一處更新梅克獅遊戲的公告與背景。",
       technologies: [
         "Typescript",
         "Vite",
@@ -404,18 +448,13 @@ export const DATA = {
         "Naive UI",
         "Sass",
       ],
-      links: [
-        {
-          type: "系統文件",
-          href: "https://gamma.app/docs/JOB--r26uza4hcudyqnw",
-          icon: <Icons.document className="size-3" />,
-        },
-      ],
+      links: [],
       image: "",
       video: "/twmakers-admin.mp4",
     },
     {
       title: "KOALA+ - 團體專題",
+      hidden: true,
       href: "https://tibamef2e.com/cgd103/g1/",
       dates: "November 2022 - January 2023",
       description:
@@ -453,6 +492,7 @@ export const DATA = {
     },
     {
       title: "GERCERY 德式選物店 - 個人專題",
+      hidden: true,
       href: "https://bear320.github.io/GERCERY/",
       dates: "October 2022 - November 2022",
       description:
@@ -478,7 +518,7 @@ export const DATA = {
       image: "",
       video: "/gercery.mp4",
     },
-  ],
+  ].filter((project) => !project.hidden),
   techSharing: [
     {
       title: "前端開發筆記：View Transition",
