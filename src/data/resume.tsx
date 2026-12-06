@@ -91,7 +91,7 @@ export const DATA = {
       start: "Apr 2023",
       end: "Oct 2025",
       description:
-        "運用技能：JavaScript、TypeScript、Vue3、Nuxt3、React、Tailwind CSS、Sass。<br/>工作內容：前端頁面搭建、既有網站維護、串接 API、程式碼重構、後台與操作系統開發、互動遊戲開發、技術文件撰寫、前端技術研究、SEO 設置。<br/>參與專案：台灣戲曲中心（觀眾服務網、洗手間看板系統）、技職大玩JOB（官網維護、後台系統開發、互動遊戲開發與重構）、可口可樂互動專案（闖關與抽獎系統開發）、三軍總醫院運動醫學中心（智慧戰情室分析系統開發）、台灣國際人工智慧暨物聯網展（互動遊戲開發）、公司內部專案（官網重構與 SEO 設置、場域監控系統開發）。",
+        "運用技能：JavaScript、TypeScript、Vue3、Nuxt3、React、Tailwind CSS、Sass。<br/>工作內容：前端頁面搭建、既有網站維護、串接 API、程式碼重構、後台與操作系統開發、互動遊戲開發、技術文件撰寫、前端技術研究、SEO 設置。<br/>參與專案：這嘉最好玩（嘉義商圈旅遊網站）、台灣戲曲中心（觀眾服務網、洗手間看板系統）、技職大玩JOB（官網維護、後台系統開發、互動遊戲開發與重構）、可口可樂互動專案（闖關與抽獎系統開發）、三軍總醫院運動醫學中心（智慧戰情室分析系統開發）、台灣國際人工智慧暨物聯網展（互動遊戲開發）、公司內部專案（官網重構與 SEO 設置、場域監控系統開發）。",
     },
     {
       company: "ProLINK International Translation Service Limited",
@@ -192,6 +192,11 @@ export const DATA = {
           href: "https://audienceservice.ncfta.gov.tw/",
           icon: <Icons.globe className="size-3" />,
         },
+        {
+          type: "專案說明",
+          href: "https://auto-aiot.com/cases/posts/theatre-center-1",
+          icon: <Icons.document className="size-3" />,
+        },
       ],
       image: "",
       video: "/audience-service.mp4",
@@ -217,8 +222,8 @@ export const DATA = {
       ],
       links: [
         {
-          type: "系統文件",
-          href: "https://gamma.app/docs/-q7z5fcrn8z3ghuu",
+          type: "專案說明",
+          href: "https://auto-aiot.com/cases/posts/theatre-center-2",
           icon: <Icons.document className="size-3" />,
         },
       ],
@@ -272,8 +277,8 @@ export const DATA = {
       ],
       links: [
         {
-          type: "系統文件",
-          href: "https://gamma.app/docs/-c1s8mlc992ts08r",
+          type: "專案說明",
+          href: "https://auto-aiot.com/cases/posts/tsgh-1",
           icon: <Icons.document className="size-3" />,
         },
         {
@@ -364,6 +369,11 @@ export const DATA = {
           href: "https://www.twmakers.com.tw/web/game/game_mex.jsp#gameInId",
           icon: <Icons.globe className="size-3" />,
         },
+        {
+          type: "專案說明",
+          href: "https://auto-aiot.com/cases/posts/twmakers",
+          icon: <Icons.document className="size-3" />,
+        },
       ],
       image: "",
       video: "/maker-lion.mp4",
@@ -438,13 +448,7 @@ export const DATA = {
         "Naive UI",
         "Sass",
       ],
-      links: [
-        {
-          type: "系統文件",
-          href: "https://gamma.app/docs/JOB--r26uza4hcudyqnw",
-          icon: <Icons.document className="size-3" />,
-        },
-      ],
+      links: [],
       image: "",
       video: "/twmakers-admin.mp4",
     },
